@@ -23,7 +23,7 @@
     * none
 
     Data attributes required for JS:
-    * none
+    * data-region="tool-mobile-animation" on the element that holds the animation
 
     Context variables required for this template:
     * link Optional URL displayed below the preview.
@@ -44,9 +44,10 @@
         <div class="form-text mt-2">
             <div class="row g-4">
                 <div class="col-12 col-lg-8 col-xl-6 text-center mb-3">
-                    <div class="tool-mobile-branding-preview-wrapper">
-                        <div class="rounded overflow-hidden border">
+                    <div class="tool-mobile-branding-preview-wrapper" data-region="tool-mobile-animation">
+                        <div class="rounded overflow-hidden border tool-mobile-branding-preview-frame">
                             {{> tool_mobile/feature_animation_custom}}
+                            {{> tool_mobile/animation_toggle_button}}
                         </div>
 
                         {{#learnmore}}
@@ -75,4 +76,8 @@
         </div>
     </div>
 </div>
-
+{{#js}}
+require(['tool_mobile/animation_toggle'], function(animationToggle) {
+    animationToggle.init();
+});
+{{/js}}
