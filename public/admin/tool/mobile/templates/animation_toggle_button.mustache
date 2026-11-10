@@ -1,0 +1,43 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_mobile/animation_toggle_button
+
+    Play and pause button for the Premium feature animations.
+    It must be placed inside an element with data-region="tool-mobile-animation".
+
+    Classes required for JS:
+    * none
+
+    Data attributes required for JS:
+    * data-action="tool-mobile-animation-toggle"
+    * data-play-label
+    * data-pause-label
+
+    Context variables required for this template:
+    * none
+
+    Example context (json):
+    {
+    }
+}}
+<button type="button" class="tool-mobile-animation-toggle" data-action="tool-mobile-animation-toggle"
+    data-play-label="{{#str}} playanimation, tool_mobile {{/str}}"
+    data-pause-label="{{#str}} pauseanimation, tool_mobile {{/str}}"
+    aria-label="{{#str}} playanimation, tool_mobile {{/str}}" title="{{#str}} playanimation, tool_mobile {{/str}}">
+    <i class="fa-solid fa-play" aria-hidden="true"></i>
+</button>
